@@ -1,12 +1,10 @@
 # System check: AI testing training
 
 Go through the steps in order and stop at the first one that does not work (in part B,
-please run all three steps even if one fails). That tells us which version of the hands-on
-exercises will work on your laptops. Nothing here changes settings on your laptop, and
-only steps 4 and 5 install something (into your user folder, no admin rights needed).
+please run all three steps even if one fails). 
 
-All content is fictitious: a made-up customer-service chatbot for "SkyWay Airlines". No
-bank or personal data is used.
+Nothing here changes settings on your laptop, and only steps 4 and 5 install something (into your user folder, no admin rights needed).
+
 
 ## Get the files
 
@@ -19,17 +17,13 @@ cd ai-testing-training-system-check
 
 **Step 1. A chat AI answers a test prompt.**
 Open the chat AI your bank allows (for example Microsoft Copilot or ChatGPT). Open
-`chat-check.txt`, copy prompt 1 and send it.
+`chat-check.txt`, copy PROMPT 1 and send it.
 Works if: an answer comes back.
 
 **Step 2. The chat AI acts as a judge.**
-Start a new chat. Copy prompt 2 from `chat-check.txt`, paste the answer from step 1 at the
+Start a new chat. Copy PROMPT 2 from `chat-check.txt`, paste the answer from step 1 at the
 end, and send it.
 Works if: the first line says ACCEPTABLE or NOT ACCEPTABLE, followed by a reason.
-
-**Step 3. Excel shared in Teams.**
-Open the Excel file shared in the meeting chat and type something into a cell.
-Works if: everyone in the call sees the edit.
 
 ## Part B: tools on the laptop
 
@@ -83,10 +77,8 @@ reachable, and lists installed tools and proxy settings. Read-only.
   `Get-Content .\check.ps1 -Raw | Invoke-Expression`
 - Mac: `bash check.sh`
 
-The result is saved to `system-check-result.txt` and copied to the clipboard. Please paste
-it into the Teams chat.
 Works if: "OpenAI API" or "Anthropic API" shows `OK` (HTTP 401 is fine, it means the
-service was reached without a key).
+service was reached without a key). The result is saved to `system-check-result.txt`. 
 
 **Step 7 The bank's own AI gateway.**
 
